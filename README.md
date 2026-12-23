@@ -1,1 +1,3 @@
-# Fortnite-Emotes-Extended-l4d
+# Fortnite-Emotes-Extended
+
+https://forums.alliedmods.net/showthread.php?t=318981
